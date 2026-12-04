@@ -1,0 +1,9 @@
+modSDL2 = 0, 0, 0, 0, C
+modOpengl = 0, 0, 0, 0, C
+modROM = 0, 0, 0, 0, C
+modMain = 52, 52, 1085, 556, Z
+modMemory = 0, 0, 0, 0, C
+modBoot = 0, 0, 0, 0, C
+modMath64 = 78, 78, 1111, 582, 
+modFPU = 104, 104, 1137, 608, 
+modCPU = 130, 130, 1163, 634, 
